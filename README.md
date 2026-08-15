@@ -17,7 +17,8 @@
     --text-faint: #5E6C82;
     --amber: #E8A33D;
     --amber-dim: #B87F2E;
-    --teal: #4FA69B;
+    --teal: #4FA69B;<img width="1876" height="886" alt="Screenshot 2026-08-15 135306" src="https://github.com/user-attachments/assets/3dfeea04-aa50-4aaf-9604-1e6a0752fac3" />
+
     --line: rgba(237,234,226,0.10);
     --line-strong: rgba(237,234,226,0.18);
     --mono: 'JetBrains Mono', ui-monospace, monospace;
